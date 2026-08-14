@@ -1,4 +1,4 @@
-# Lock-Free Limit Order Book / Matching Engine
+# Lock-Free Limit Order Book / Matching Engine - August 2026
 
 A price-time-priority limit order book in C++20, built to answer one
 question honestly: **can this implementation reason correctly about
