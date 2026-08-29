@@ -26,6 +26,7 @@ static void print_top(OrderBookArray& book) {
 
 int main() {
     OrderBookArray book(/*min_price=*/9'000, /*max_price=*/11'000);
+    
     Sequence seq = 0;
 
     std::printf("Add resting bid: id=1 BUY 100 @ 9990\n");
