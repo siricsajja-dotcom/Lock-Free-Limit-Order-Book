@@ -1,6 +1,6 @@
 // Minimal header-only test harness (no external test framework dependency,
 // keeps the project buildable with nothing but a C++ compiler).
-//
+
 // Strategy: run the SAME randomized order flow through both OrderBookMap
 // and OrderBookArray and assert they produce identical fills and identical
 // top-of-book at every step. This is the property that actually matters —
